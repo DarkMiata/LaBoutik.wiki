@@ -10,7 +10,6 @@ affichage produits dans la boutique récupéré:
 
 
 menu bar:
-"navbar navbar-default navbar-fixed-top"
-
-[http://bootsnipp.com/snippets/n2Gd8](http://bootsnipp.com/snippets/n2Gd8)
+"Flipkart like navbar"
+[http://bootsnipp.com/snippets/featured/flipkart-like-navbar](http://bootsnipp.com/snippets/featured/flipkart-like-navbar)
 
