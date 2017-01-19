@@ -17,3 +17,7 @@ Formulaire des produits:
 
 
 front login récupéré sur http://bootsnipp.com/snippets/featured/register-page
+
+front affichage produits dans la boutique récupéré:
+   "Ecommerce Product Display"
+   [http://bootsnipp.com/snippets/featured/ecommerce-product-display](http://bootsnipp.com/snippets/featured/ecommerce-product-display)
